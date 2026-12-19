@@ -14,3 +14,5 @@ packed-integer `_heapq` Dijkstra otherwise, `os._exit` after writing.
 ![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Unicatsolana/road-networks-38e299b5-e5fresh/reward.svg)
 
 Bounty: https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5
+
+[Make.fun bounty](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
